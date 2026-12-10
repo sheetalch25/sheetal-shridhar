@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+ <meta name="theme-color" content="#4a0d18">
+ <title>Sheetal &amp; Shridhar · Wedding invitation</title>
+ <meta property="og:title" content="Sheetal &amp; Shridhar · Wedding invitation">
+ <meta property="og:description" content="Join us in Rajkot, February 2027. Kindly RSVP.">
+ <style>
+   html,body{margin:0;height:100%;background:#4a0d18;overflow:hidden}
+   /* The invite fills the whole screen. */
+   iframe{position:fixed;inset:0;width:100%;height:100%;border:0;display:block;background:#4a0d18}
+   noscript{position:fixed;inset:0;display:grid;place-items:center;color:#f6e8e8;font:16px Georgia,serif;text-align:center;padding:24px}
+   noscript a{color:#e8cd8a}
+ </style>
+</head>
+<body>
+ <!-- Paste your web app address (the one ending in /exec) between the quotes below -->
+ <iframe id="invite" title="Wedding invitation" allow="clipboard-write"></iframe>
+ <noscript>This invitation needs JavaScript. <a id="plain" href="#">Open it here</a></noscript>
+ <script>
+   const APP_URL = 'https://script.google.com/macros/s/AKfycbwGpYvWRlSV0DdXAYxtH0R4UrAMtSiqp2VNX5ReH60k8TbLpe_jouNDgOlTWrH5oXVtQg/exec';   // e.g. https://script.google.com/macros/s/AKfy.../exec
+   document.getElementById('invite').src = APP_URL;
+   document.getElementById('plain').href = APP_URL;
+ </script>
+</body>
+</html>
